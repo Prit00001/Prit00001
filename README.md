@@ -34,7 +34,7 @@ Turns photos of product labels into labelled, reviewable blocks such as ingredie
 
 Answers ML research questions from a paper library, live arXiv results or your own PDF, and checks every citation against the sources it retrieved.
 
-- Reranking raised library Recall@1 from 0.711 to **0.783** on a 143-question eval set
+- Reranking raised library Recall@1 from 0.711 to **0.802** on 110 scored eval questions
 
 `LangGraph` `FAISS` `pgvector` `Cross-encoder reranking` `FastAPI`
 
